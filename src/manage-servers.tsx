@@ -24,7 +24,7 @@ export default function Command() {
       }
     >
       <Form.Description text="This form showcases all available form elements." />
-      <Form.TextField id="textfield" title="Text field" placeholder="Enter text" defaultValue="Raycast" />
+      <Form.TextField id="textfield" title="Server name" placeholder="TruneNAS Server" defaultValue="TruneNAS Server" />
       <Form.TextArea id="textarea" title="Text area" placeholder="Enter multi-line text" />
       <Form.Separator />
       <Form.DatePicker id="datepicker" title="Date picker" />

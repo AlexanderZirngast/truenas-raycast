@@ -3,7 +3,7 @@
   "name": "truenas",
   "title": "TrueNAS",
   "description": "View metrics from your truenas server",
-  "icon": "extension-icon.png",
+  "icon": "icon.png",
   "author": "alexander_z",
   "platforms": [
     "macOS"
@@ -21,10 +21,17 @@
       "mode": "view"
     },
     {
-      "name": "add",
-      "title": "add",
+      "name": "manage-servers",
+      "title": "manage-servers",
       "subtitle": "",
-      "description": "add your truenas instance",
+      "description": "add your truenas instances",
+      "mode": "view"
+    },
+     {
+      "name": "edit-server",
+      "title": "edit-server",
+      "subtitle": "",
+      "description": "edit your truenas instance",
       "mode": "view"
     }
   ],
